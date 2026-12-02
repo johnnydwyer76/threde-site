@@ -1,3 +1,7 @@
 .git
 .wrangler
 *.patch
+src
+wrangler.jsonc
+.gitignore
+.assetsignore

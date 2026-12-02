@@ -1,12 +1,28 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "threde-site",
+  "main": "src/worker.js",
   "compatibility_date": "2025-09-27",
   "observability": {
     "enabled": true
   },
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "binding": "ASSETS",
+    // Run the visit logger for page requests only; media, robots.txt and
+    // scanner probes for missing files are served directly without it.
+    "run_worker_first": [
+      "/",
+      "/index.html",
+      "/download",
+      "/download.html",
+      "/privacy",
+      "/privacy.html",
+      "/terms-of-service",
+      "/terms-of-service.html",
+      "/uninstall",
+      "/uninstall.html"
+    ]
   },
   "compatibility_flags": [
     "nodejs_compat"
