@@ -104,6 +104,22 @@
       margin: 0 auto 48px;
     }
 
+    /* ── DEMO VIDEO ── */
+    .demo-section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    .demo-section video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--grey-4);
+      border-radius: 8px;
+      background: var(--grey-5);
+    }
+
     /* ── EMAIL GATE FORM ── */
     .email-gate {
       max-width: 420px;
@@ -355,6 +371,13 @@
       <p class="form-error" id="form-error">Please enter a valid email address.</p>
       <p class="form-success" id="form-success">You're on the list. We'll send a TestFlight invite soon.</p>
     </form>
+  </section>
+
+  <section class="demo-section" aria-label="Threde demo">
+    <video src="media/threde-demo.mp4" poster="media/threde-demo-poster.jpg"
+           autoplay muted loop playsinline preload="metadata">
+      A short demo of a Threde briefing.
+    </video>
   </section>
 
   <hr class="section-divider">
